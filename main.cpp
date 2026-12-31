@@ -442,8 +442,8 @@ int main(int argc, char* argv[])
     bool retailFormat = false;
     size_t i;
 
-    SetConsoleTitleA("ChiliEdit v1.10");
-    printf("ChiliEdit v1.10 (VS2003 build)\n");
+    SetConsoleTitleA("ChiliEdit");
+    printf("ChiliEdit v1.10\n");
     printf("Neighbours from Hell userdata.ngh converter\n\n");
 
     if (argc == 2)
